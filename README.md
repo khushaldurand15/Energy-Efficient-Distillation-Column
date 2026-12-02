@@ -79,3 +79,5 @@ simulate_column(p, ctrl, A.op, struct('ff_on', 1), false);
 - The PI blocks have zero-crossing detection switched off. With the error at round-off level, the anti-windup logic otherwise makes the solver stall.
 - Energy and cost assumptions: latent heat 30,700 kJ/kmol (benzene, NIST WebBook); 5-bar saturated steam (Engineering ToolBox); coal 4,500 kcal/kg at Rs 7,000/t; boiler efficiency 0.75; 8,000 h/yr. The percentage saving does not depend on these.
 - Main references: Skogestad (1997) for Column A; Stephanopoulos (1984) for the control concepts; Rivera et al. (1986) and Skogestad (2003) for IMC tuning.
+
+The project details, results, plots, and references are available in [Report.pdf](./Report.pdf).
